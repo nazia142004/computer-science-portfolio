@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager | Interactive JavaScript Application</title>
+  <meta name="description" content="Responsive client-side student task management dashboard with priorities, deadlines, overdue detection, statistics, and localStorage persistence.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to task workspace</a>
+
+  <header class="app-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <a class="back-link" href="../../index.html#projects">
+          <span aria-hidden="true">&larr;</span> Back to Portfolio
+        </a>
+        <h1>Student Task Manager</h1>
+        <p class="subtitle">Organise coursework, module deadlines, and study priorities locally in your browser.</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="load-demo-btn" class="btn btn-secondary">
+          Load Sample Tasks
+        </button>
+        <button type="button" id="theme-toggle" class="btn btn-ghost" aria-pressed="false" aria-label="Toggle colour theme">
+          <span id="theme-label">Dark Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container app-main">
+    <!-- Live region for accessible status announcements -->
+    <div id="status-banner" class="status-banner" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Summary Statistics & Progress Indicator -->
+    <section aria-labelledby="stats-heading" class="stats-section">
+      <h2 id="stats-heading" class="sr-only">Task Summary Statistics</h2>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span class="stat-label">Total Tasks</span>
+          <strong id="stat-total" class="stat-value">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Pending</span>
+          <strong id="stat-pending" class="stat-value">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Completed</span>
+          <strong id="stat-completed" class="stat-value stat-success">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Overdue</span>
+          <strong id="stat-overdue" class="stat-value stat-danger">0</strong>
+        </article>
+      </div>
+
+      <div class="progress-panel" aria-label="Overall task completion progress">
+        <div class="progress-header">
+          <span class="progress-title">Completion Progress</span>
+          <span id="completion-percent" class="progress-percent">0%</span>
+        </div>
+        <div
+          class="progress-track"
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+          aria-labelledby="completion-percent"
+          id="progress-bar-container"
+        >
+          <div id="progress-fill" class="progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="workspace-grid">
+      <!-- Task Creation / Editing Form -->
+      <section class="panel form-panel" aria-labelledby="form-heading">
+        <h2 id="form-heading">Create New Task</h2>
+        <form id="task-form" novalidate>
+          <input type="hidden" id="editing-task-id" value="">
+
+          <div class="form-group">
+            <label for="task-title">Task Title <span aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="task-title"
+              name="title"
+              maxlength="100"
+              required
+              placeholder="e.g., Review SQL normalisation notes"
+              autocomplete="off"
+            >
+            <p id="title-error" class="field-error" role="alert" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label for="task-module">Module / Course (optional)</label>
+            <input
+              type="text"
+              id="task-module"
+              name="module"
+              maxlength="50"
+              placeholder="e.g., B201 Computer Science Lab"
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="task-priority">Priority <span aria-hidden="true">*</span></label>
+              <select id="task-priority" name="priority">
+                <option value="high">High</option>
+                <option value="medium" selected>Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="task-deadline">Deadline <span aria-hidden="true">*</span></label>
+              <input type="date" id="task-deadline" name="deadline" required>
+              <p id="deadline-error" class="field-error" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="task-notes">Notes (optional)</label>
+            <textarea
+              id="task-notes"
+              name="notes"
+              rows="3"
+              maxlength="300"
+              placeholder="Key deliverables, references, or subtasks..."
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="submit-btn" class="btn btn-primary">Add Task</button>
+            <button type="button" id="cancel-edit-btn" class="btn btn-secondary" hidden>
+              Cancel Edit
+            </button>
+          </div>
+        </form>
+
+        <p class="storage-note">
+          Data is saved locally in your browser via <code>localStorage</code>. Clearing browser site data removes saved tasks.
+        </p>
+      </section>
+
+      <!-- Task List, Search, Filter & Sort Controls -->
+      <section class="panel list-panel" aria-labelledby="tasks-heading">
+        <div class="list-header">
+          <h2 id="tasks-heading">Task Dashboard</h2>
+          <button type="button" id="clear-completed-btn" class="btn btn-ghost btn-sm" hidden>
+            Clear Completed
+          </button>
+        </div>
+
+        <div class="controls-bar">
+          <div class="search-box">
+            <label for="search-input" class="sr-only">Search tasks</label>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search by title, module, or notes..."
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter tasks by status">
+            <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-chip" data-filter="pending" aria-pressed="false">Pending</button>
+            <button type="button" class="filter-chip" data-filter="completed" aria-pressed="false">Completed</button>
+            <button type="button" class="filter-chip" data-filter="overdue" aria-pressed="false">Overdue</button>
+          </div>
+
+          <div class="sort-box">
+            <label for="sort-select">Sort by</label>
+            <select id="sort-select">
+              <option value="deadline-asc">Deadline (Earliest first)</option>
+              <option value="deadline-desc">Deadline (Latest first)</option>
+              <option value="priority-desc">Priority (High to Low)</option>
+              <option value="priority-asc">Priority (Low to High)</option>
+              <option value="created-desc">Recently Created</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="task-list" class="task-list" aria-live="polite"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <p id="empty-title" class="empty-title">No tasks yet</p>
+          <p id="empty-subtitle" class="empty-subtitle">
+            Create your first academic task using the form, or load synthetic sample tasks to explore the dashboard.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Accessible Confirmation Modal for Destructive Actions -->
+  <dialog id="confirm-dialog" class="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <div class="dialog-content">
+      <h2 id="confirm-title">Confirm Action</h2>
+      <p id="confirm-message">Are you sure you want to proceed?</p>
+      <div class="dialog-actions">
+        <button type="button" id="confirm-cancel-btn" class="btn btn-secondary">Cancel</button>
+        <button type="button" id="confirm-proceed-btn" class="btn btn-danger">Delete</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

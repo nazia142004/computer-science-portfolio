@@ -1,0 +1,12 @@
+test_01_homepage_loads_and_has_no_console_errors (test_portfolio_playwright.TestPortfolioAndTaskManager.test_01_homepage_loads_and_has_no_console_errors) ... ok
+test_02_internal_relative_links_resolve_without_404 (test_portfolio_playwright.TestPortfolioAndTaskManager.test_02_internal_relative_links_resolve_without_404) ... ok
+test_03_theme_switching_and_persistence (test_portfolio_playwright.TestPortfolioAndTaskManager.test_03_theme_switching_and_persistence) ... ok
+test_04_project_filtering_and_cv_controls (test_portfolio_playwright.TestPortfolioAndTaskManager.test_04_project_filtering_and_cv_controls) ... ok
+test_05_responsive_viewports_no_horizontal_overflow_and_mobile_menu (test_portfolio_playwright.TestPortfolioAndTaskManager.test_05_responsive_viewports_no_horizontal_overflow_and_mobile_menu) ... ok
+test_06_keyboard_accessibility_skip_link_and_performance_metrics (test_portfolio_playwright.TestPortfolioAndTaskManager.test_06_keyboard_accessibility_skip_link_and_performance_metrics) ... ok
+test_07_student_task_manager_full_workflow_and_persistence (test_portfolio_playwright.TestPortfolioAndTaskManager.test_07_student_task_manager_full_workflow_and_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 21.261s
+
+OK

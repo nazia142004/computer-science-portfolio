@@ -1,0 +1,33 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Local runtime databases and generated exports
+*.db
+*.sqlite
+*.sqlite3
+projects/python-inventory-system/exports/
+projects/python-inventory-system/data/
+
+# LaTeX build intermediates (keep cv.tex and compiled cv.pdf)
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk
+cv/*.synctex.gz
+
+# Local assessment brief PDF (not part of portfolio repository)
+B201 Reassessment Brief*.pdf
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nazia | Computer Science Portfolio</title>
+  <meta name="description" content="Computer Science student portfolio showcasing practical Python, SQL/SQLite, HTML5, CSS3, JavaScript, and LaTeX projects for a working student role.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="container nav-container" aria-label="Primary navigation">
+      <a class="brand" href="#home">
+        <span class="brand-badge" data-profile-field="student-initials" aria-hidden="true">N</span>
+        <span data-profile-field="student-name">Nazia</span>
+      </a>
+
+      <ul id="primary-nav-list" class="nav-links">
+        <li><a class="nav-link active" href="#home" aria-current="location">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#cv">CV</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false" aria-label="Toggle light and dark theme">
+          <span id="theme-label">Dark Mode</span>
+        </button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav-list">
+          Menu
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 5.2 Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-eyebrow">
+            Computer Science Student &bull; <span data-profile-field="university-name">Gisma University of Applied Sciences</span>
+          </span>
+          <h1 class="hero-title" data-profile-field="student-name">Nazia</h1>
+          <p class="hero-subtitle">
+            <span data-profile-field="degree-programme">Bachelor’s of Computer Science</span> &mdash; Working Student Applicant
+          </p>
+          <p class="hero-description">
+            Building maintainable software, relational database schemas, and accessible web interfaces grounded in modular architecture, input validation, and automated testing.
+          </p>
+          <p class="hero-meta">
+            <strong>Career Interests:</strong> <span data-profile-field="career-interests">Data and AI</span>
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-outline-light" href="#cv">Download CV</a>
+          </div>
+
+          <div class="profile-links-row" aria-label="External profiles">
+            <span data-profile-link="github"></span>
+            <span data-profile-link="linkedin"></span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/images/hero-illustration.svg"
+            alt="Geometric computer science illustration depicting a code editor, SQLite database cylinder, and verified web module."
+            width="420"
+            height="340"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.3 About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-lead">
+            Academic foundation, engineering mindset, and motivation for a working student role.
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <article class="card">
+            <h3>Academic Background &amp; Problem-Solving Approach</h3>
+            <p>
+              I am currently studying <strong data-profile-field="degree-programme">Bachelor’s of Computer Science</strong> at
+              <strong data-profile-field="university-name">Gisma University of Applied Sciences</strong>
+              (<span data-profile-field="student-location">Berlin, Germany</span>). My coursework in computer science focuses on turning ambiguous requirements into structured, testable software components.
+            </p>
+            <p>
+              When approaching a technical task, I prioritise clear data modelling, explicit boundary validation, automated regression tests, and concise documentation so another engineer can read, verify, and extend the codebase quickly.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Technical Interests &amp; Working Student Goals</h3>
+            <p>
+              My technical focus areas include <strong data-profile-field="career-interests">Data and AI</strong>, relational data modelling with SQL, backend scripting in Python, and responsive, accessible frontend development using semantic HTML5, CSS3, and Vanilla JavaScript.
+            </p>
+            <p>
+              I am seeking a working student position where I can apply my practical university project experience in software development, automated testing, and technical documentation while learning from an experienced engineering team.
+            </p>
+          </article>
+        </div>
+
+        <div class="notice-box" role="note">
+          <strong>Profile Note:</strong> Primary student profile, CV header, and contact details are configured in <code>assets/js/profile.js</code>. Confirm the remaining module titles (<code>[MODULE 2..4]</code>) in the Education section from your official transcript before final deployment.
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.4 Education Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-lead">
+            Formal computer science studies and verified project learning outcomes.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-item">
+            <div class="timeline-meta">
+              <div>
+                <h3 data-profile-field="university-name">Gisma University of Applied Sciences</h3>
+                <p>
+                  <strong data-profile-field="degree-programme">Bachelor’s of Computer Science</strong> &bull;
+                  <span data-profile-field="student-location">Berlin, Germany</span>
+                </p>
+              </div>
+              <span class="timeline-dates" data-profile-field="education-dates">2024-2028</span>
+            </div>
+
+            <div class="two-col-grid">
+              <div>
+                <h4>Relevant Academic Modules</h4>
+                <ul id="education-modules-list" class="clean-list">
+                  <li>B201 Computer Science Lab (Confirmed Assessment Module)</li>
+                  <li>[MODULE 2 - Confirm from official transcript]</li>
+                  <li>[MODULE 3 - Confirm from official transcript]</li>
+                  <li>[MODULE 4 - Confirm from official transcript]</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Key Learning Outcomes Demonstrated</h4>
+                <ul class="clean-list">
+                  <li>Design and publish a static portfolio website using semantic HTML5, CSS3, and GitHub Pages.</li>
+                  <li>Build modular Python applications backed by SQLite with unit test verification.</li>
+                  <li>Normalise relational databases to 3NF with foreign keys, constraints, views, and transactions.</li>
+                  <li>Document engineering rationale, limitations, and reproducible test results.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.5 Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Competencies</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-lead">
+            Core technologies actively demonstrated across this portfolio's source code, tests, and documentation.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <h3>Programming</h3>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">SQL</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Web Development</h3>
+            <ul class="tag-list">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">Responsive Web Design</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Databases</h3>
+            <ul class="tag-list">
+              <li class="tag">SQLite</li>
+              <li class="tag">Relational Database Design</li>
+              <li class="tag">Database Queries</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Development Tools</h3>
+            <ul class="tag-list">
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">Browser Developer Tools</li>
+              <li class="tag">LaTeX</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Software Engineering</h3>
+            <ul class="tag-list">
+              <li class="tag">Software Testing</li>
+              <li class="tag">Debugging</li>
+              <li class="tag">Technical Documentation</li>
+              <li class="tag">Modular Programming</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.6 Technical Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Practical Evidence</span>
+          <h2 class="section-title">Technical Projects</h2>
+          <p class="section-lead">
+            Three original, locally verified computer science projects with documented architectures, synthetic demo data, and automated test results.
+          </p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-buttons" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+            <button type="button" class="filter-btn" data-filter="sql" aria-pressed="false">SQL &amp; SQLite</button>
+            <button type="button" class="filter-btn" data-filter="javascript" aria-pressed="false">Web / JavaScript</button>
+          </div>
+          <span id="project-filter-count" class="filter-count" aria-live="polite">Showing 3 of 3 projects</span>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Python Inventory Management System -->
+          <article class="card project-card" data-categories="python sql">
+            <div class="project-header">
+              <div>
+                <span class="project-type">CLI Application &bull; Python 3 + SQLite</span>
+                <h3>Python Inventory Management System</h3>
+              </div>
+              <span class="status-badge">9/9 unittest Passed</span>
+            </div>
+
+            <div class="project-details-grid">
+              <div class="detail-block">
+                <h4>Overview</h4>
+                <p>Modular command-line inventory tracker managing lab hardware stock, reorder alerts, valuations, and CSV reporting with persistent SQLite storage.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Problem Addressed</h4>
+                <p>Eliminates manual spreadsheet errors such as duplicate product codes, negative stock quantities, and inconsistent valuation totals.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Technologies Used</h4>
+                <p>Python 3.12, SQLite (<code>sqlite3</code>), <code>unittest</code>, <code>csv</code>, <code>argparse</code>, <code>tempfile</code>.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Implementation Approach</h4>
+                <p>Layered into <code>database.py</code> (parameterised SQLite persistence), <code>inventory.py</code> (input validation &amp; business logic), <code>seed_data.py</code> (8 labelled synthetic items), and <code>main.py</code> (CLI menu + <code>--demo</code> runner).</p>
+              </div>
+              <div class="detail-block">
+                <h4>Main Features</h4>
+                <ul class="clean-list">
+                  <li>Full CRUD with case-insensitive SKU uniqueness checks and negative value rejection.</li>
+                  <li>Keyword search, category filter, low-stock detection (<code>qty &lt;= reorder_level</code>), and CSV export.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>Verified Results</h4>
+                <p>All 9 unit tests passed (<code>0.386s</code>) using isolated temporary databases; <code>--demo</code> verified 8 synthetic SKUs totalling 87 units (EUR 13,159.11) and 3 low-stock alerts.</p>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="projects/python-inventory-system/index.html">Project Guide &amp; Execution Evidence</a>
+              <a class="btn btn-secondary btn-sm" href="projects/python-inventory-system/main.py">View main.py</a>
+              <a class="btn btn-secondary btn-sm" href="projects/python-inventory-system/test_inventory.py">View test_inventory.py</a>
+              <a class="btn btn-secondary btn-sm" href="projects/python-inventory-system/README.md">README.md</a>
+            </div>
+          </article>
+
+          <!-- Project 2: SQL Library Database Management System -->
+          <article class="card project-card" data-categories="sql python">
+            <div class="project-header">
+              <div>
+                <span class="project-type">Relational Database &bull; SQLite 3NF</span>
+                <h3>SQL Library Database Management System</h3>
+              </div>
+              <span class="status-badge">6/6 Integrity Tests Passed</span>
+            </div>
+
+            <div class="project-details-grid">
+              <div class="detail-block">
+                <h4>Overview</h4>
+                <p>Normalised six-table library database demonstrating relational schema design, explicit foreign-key enforcement, analytical SQL queries, reusable views, and transaction safety.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Problem Addressed</h4>
+                <p>Prevents orphan loan records, copy-count mismatches (<code>available_copies &gt; total_copies</code>), and many-to-many author duplication.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Technologies Used</h4>
+                <p>SQLite 3.42, SQL (<code>DDL</code>/<code>DML</code>), Mermaid ERD, Python <code>sqlite3</code> verification suite.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Implementation Approach</h4>
+                <p>Six 3NF tables (<code>authors</code>, <code>categories</code>, <code>books</code>, <code>book_authors</code>, <code>members</code>, <code>loans</code>) with <code>PRAGMA foreign_keys = ON</code>, <code>CHECK</code>/<code>UNIQUE</code> constraints, 6 indexes, 3 views, and atomic checkout/return/rollback transactions.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Main Features</h4>
+                <ul class="clean-list">
+                  <li><code>INNER JOIN</code>, <code>LEFT JOIN</code>, <code>GROUP BY</code>, <code>HAVING</code>, aggregates, subqueries, and CTEs.</li>
+                  <li>Overdue loan identification, availability status views, and member borrowing history.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>Verified Results</h4>
+                <p>6/6 automated constraint &amp; integrity tests passed; <code>run_demo.py</code> verified Q1&ndash;Q6 outputs, 3 overdue loans, and transaction rollback preservation.</p>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="projects/sql-library-database/index.html">Schema, ERD &amp; Query Evidence</a>
+              <a class="btn btn-secondary btn-sm" href="projects/sql-library-database/schema.sql">View schema.sql</a>
+              <a class="btn btn-secondary btn-sm" href="projects/sql-library-database/queries.sql">View queries.sql</a>
+              <a class="btn btn-secondary btn-sm" href="projects/sql-library-database/README.md">README.md</a>
+            </div>
+          </article>
+
+          <!-- Project 3: Interactive Student Task Management Application -->
+          <article class="card project-card" data-categories="javascript">
+            <div class="project-header">
+              <div>
+                <span class="project-type">Static Web Application &bull; HTML5 / CSS3 / JS</span>
+                <h3>Interactive Student Task Management Application</h3>
+              </div>
+              <span class="status-badge">Live on GitHub Pages</span>
+            </div>
+
+            <div class="project-details-grid">
+              <div class="detail-block">
+                <h4>Overview</h4>
+                <p>Standalone responsive dashboard helping students manage module deadlines, task priorities, overdue alerts, and completion progress directly in the browser.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Problem Addressed</h4>
+                <p>Provides immediate zero-backend task tracking and overdue deadline visibility without requiring accounts, servers, or third-party trackers.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Technologies Used</h4>
+                <p>Semantic HTML5, CSS3 Custom Properties, Vanilla JavaScript (ES6), Web Storage API (<code>localStorage</code>), ARIA live regions, <code>&lt;dialog&gt;</code> modal.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Implementation Approach</h4>
+                <p>Renders every task card exclusively via <code>document.createElement()</code> and <code>.textContent</code> (avoiding <code>innerHTML</code> XSS risks), synchronises theme with the portfolio, and validates dates strictly.</p>
+              </div>
+              <div class="detail-block">
+                <h4>Main Features</h4>
+                <ul class="clean-list">
+                  <li>Create, edit, complete, and delete tasks with accessible modal confirmation.</li>
+                  <li>Real-time search, status filters (<code>All</code>, <code>Pending</code>, <code>Completed</code>, <code>Overdue</code>), sorting, and KPI progress bar.</li>
+                </ul>
+              </div>
+              <div class="detail-block">
+                <h4>Verified Results</h4>
+                <p>Verified directly in headless Chrome via Playwright across task creation, editing, filtering, overdue calculation, theme toggle, mobile viewports, and <code>localStorage</code> reload persistence.</p>
+              </div>
+            </div>
+
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="projects/student-task-manager/index.html">Launch Live Demo</a>
+              <a class="btn btn-secondary btn-sm" href="projects/student-task-manager/app.js">View app.js</a>
+              <a class="btn btn-secondary btn-sm" href="projects/student-task-manager/README.md">README.md</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.7 CV Section -->
+    <section id="cv" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Curriculum Vitae</span>
+          <h2 class="section-title">LaTeX Curriculum Vitae</h2>
+          <p class="section-lead">
+            Single-page, ATS-friendly CV authored in LaTeX (<code>cv/cv.tex</code>) tailored for working student applications.
+          </p>
+        </div>
+
+        <div class="cv-layout">
+          <article class="card">
+            <h3>CV Access &amp; Compilation Status</h3>
+            <p>
+              The CV source is written in clean, modular LaTeX without fabricated experience or unverified claims, and the compiled <code>cv/cv.pdf</code> is served directly from this section alongside the raw <code>cv/cv.tex</code> source.
+            </p>
+
+            <div class="cv-actions">
+              <button type="button" id="download-cv-pdf" class="btn btn-primary" data-cv-path="cv/cv.pdf">
+                Download CV PDF
+              </button>
+              <button type="button" id="toggle-cv-preview" class="btn btn-secondary" aria-expanded="false" aria-controls="cv-preview-panel">
+                View Structured CV
+              </button>
+              <a class="btn btn-secondary" href="cv/cv.tex">View LaTeX Source (cv.tex)</a>
+              <a class="btn btn-secondary" href="cv/README.md">Compilation Guide</a>
+            </div>
+
+            <p id="cv-status-msg" class="cv-status-msg" role="status" hidden></p>
+
+            <div id="cv-preview-panel" class="cv-preview-panel" hidden>
+              <h4>Structured CV Preview (Mirrors <code>cv/cv.tex</code>)</h4>
+              <p><strong>Candidate:</strong> <span data-profile-field="student-name">Nazia</span> &mdash; <span data-profile-field="student-location">Berlin, Germany</span></p>
+              <p><strong>Education:</strong> <span data-profile-field="degree-programme">Bachelor’s of Computer Science</span>, <span data-profile-field="university-name">Gisma University of Applied Sciences</span> (<span data-profile-field="education-dates">2024-2028</span>)</p>
+              <p><strong>Technical Skills:</strong> Python 3, JavaScript, SQL, HTML5, CSS3, SQLite, Relational Database Design, Git, GitHub, LaTeX, <code>unittest</code>, Technical Documentation.</p>
+              <p><strong>Projects Summarised:</strong> Python Inventory Management System; SQL Library Database Management System; Interactive Student Task Management Application; Static CS Portfolio Website.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>CV Highlights</h3>
+            <ul class="clean-list">
+              <li><strong>Education Summary:</strong> <span data-profile-field="degree-programme">Bachelor’s of Computer Science</span> at <span data-profile-field="university-name">Gisma University of Applied Sciences</span> (<span data-profile-field="education-dates">2024-2028</span>).</li>
+              <li><strong>Core Competencies:</strong> Python 3, SQL/SQLite, HTML5, CSS3, JavaScript, Git, LaTeX, automated testing, and technical documentation.</li>
+              <li><strong>Project Evidence:</strong> Three documented, independently runnable software and database systems with verified test suites.</li>
+              <li><strong>Privacy Safeguard:</strong> Student ID and private contact details are omitted from public repository files.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.8 Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Get in Touch</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-lead">
+            Direct, transparent contact channels suitable for working student recruitment inquiries.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="card">
+            <h3>Direct Professional Email</h3>
+            <p>
+              <strong>Email:</strong> <code data-profile-field="contact-email-display">navjotnazia@gmail.com</code>
+            </p>
+            <p>
+              <strong>Location:</strong> <span data-profile-field="student-location">Berlin, Germany</span>
+            </p>
+            <div class="contact-row">
+              <a id="email-action-link" class="btn btn-primary btn-sm" href="#contact" hidden>Send Email</a>
+              <button type="button" id="copy-email-btn" class="btn btn-secondary btn-sm" disabled>Copy Email Address</button>
+            </div>
+            <p id="email-feedback" class="inline-feedback" role="status" aria-live="polite"></p>
+          </article>
+
+          <article class="card">
+            <h3>Developer Profiles &amp; Static Site Note</h3>
+            <div class="contact-row">
+              <span data-profile-link="github"></span>
+              <span data-profile-link="linkedin"></span>
+            </div>
+            <p class="notice-box">
+              <strong>No Misleading Contact Form:</strong> Because this portfolio is hosted as a static site on GitHub Pages with no server-side mail backend, no fake message submission form is included.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5.9 Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong data-profile-field="student-name">Nazia</strong>
+        <p style="margin: 4px 0 0; font-size: 0.88rem;">
+          &copy; 2026 <span data-profile-field="student-name">Nazia</span> &bull; Computer Science Portfolio (Gisma University of Applied Sciences)
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button type="button" id="back-to-top-btn" class="btn btn-outline-light btn-sm">
+        Back to Top &uarr;
+      </button>
+    </div>
+  </footer>
+
+  <script src="assets/js/profile.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

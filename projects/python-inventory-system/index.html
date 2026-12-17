@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Inventory Management System | Project Documentation</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to project documentation</a>
+
+  <header class="site-header">
+    <nav class="container nav-container" aria-label="Project page navigation">
+      <a class="brand" href="../../index.html#projects">
+        <span class="brand-badge" aria-hidden="true">&larr;</span>
+        <span>Back to Portfolio Projects</span>
+      </a>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+        <span id="theme-label">Dark Mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Project 1 &bull; Python 3 &amp; SQLite</span>
+        <h1 class="section-title">Python Inventory Management System</h1>
+        <p class="section-lead">
+          Modular command-line inventory tracker demonstrating SQLite persistence, input validation, low-stock detection, CSV export, and isolated <code>unittest</code> verification.
+        </p>
+      </div>
+
+      <div class="two-col-grid">
+        <article class="card">
+          <h2>Architecture &amp; Source Modules</h2>
+          <ul class="clean-list">
+            <li><a href="main.py"><code>main.py</code></a> &mdash; Menu-driven CLI interface and non-interactive <code>--demo</code> walkthrough.</li>
+            <li><a href="inventory.py"><code>inventory.py</code></a> &mdash; <code>InventoryService</code> business rules, validation, stock adjustments, and CSV export.</li>
+            <li><a href="database.py"><code>database.py</code></a> &mdash; <code>InventoryDatabase</code> SQLite schema, connection manager, and parameterised SQL.</li>
+            <li><a href="seed_data.py"><code>seed_data.py</code></a> &mdash; Eight explicitly labelled synthetic demonstration items (<code>SYN-LAP-001</code> &ndash; <code>SYN-PER-008</code>).</li>
+            <li><a href="test_inventory.py"><code>test_inventory.py</code></a> &mdash; Nine automated <code>unittest</code> cases using isolated temporary databases.</li>
+            <li><a href="README.md"><code>README.md</code></a> &mdash; Full local setup and testing instructions.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Local Execution (Windows PowerShell)</h2>
+          <p>Static websites hosted on GitHub Pages cannot execute Python directly in the browser. Clone the repository and run locally:</p>
+          <pre style="overflow-x:auto;padding:12px;border-radius:8px;background:var(--bg-subtle);"><code>cd projects/python-inventory-system
+python main.py --demo
+python main.py
+python -m unittest test_inventory.py -v</code></pre>
+          <p><strong>Synthetic Data Notice:</strong> All preloaded items are fictional synthetic records generated strictly for testing and demonstration.</p>
+        </article>
+      </div>
+
+      <article class="card" style="margin-top:24px;">
+        <h2>Verified Automated Test &amp; Demo Summary</h2>
+        <ul class="clean-list">
+          <li><strong>Unit Test Suite:</strong> 9 of 9 tests passed (<code>Ran 9 tests in 0.339s - OK</code>) covering CRUD, duplicate SKU rejection, negative quantity/price rejection, stock updates, valuation, CSV export, and cross-session persistence.</li>
+          <li><strong>Demo Run Valuation:</strong> 8 synthetic SKUs, 87 total units, total valuation EUR 13,159.11, and 3 low-stock alerts triggered (<code>SYN-ACC-006</code>, <code>SYN-MON-002</code>, <code>SYN-NET-004</code>).</li>
+          <li><strong>Evidence Logs:</strong> See <a href="../../evidence/test-outputs/python-inventory-tests.txt"><code>evidence/test-outputs/python-inventory-tests.txt</code></a> and <a href="../../evidence/test-outputs/python-inventory-demo.txt"><code>evidence/test-outputs/python-inventory-demo.txt</code></a>.</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

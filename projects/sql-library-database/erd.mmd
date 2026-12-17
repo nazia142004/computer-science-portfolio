@@ -1,0 +1,54 @@
+erDiagram
+    CATEGORIES ||--o{ BOOKS : "categorises"
+    BOOKS ||--|{ BOOK_AUTHORS : "written_via"
+    AUTHORS ||--o{ BOOK_AUTHORS : "authors"
+    BOOKS ||--o{ LOANS : "lent_in"
+    MEMBERS ||--o{ LOANS : "borrows"
+
+    CATEGORIES {
+        int category_id PK
+        string name UK
+        string shelf_code UK
+    }
+
+    AUTHORS {
+        int author_id PK
+        string full_name
+        string country
+        int birth_year
+    }
+
+    BOOKS {
+        int book_id PK
+        string isbn UK
+        string title
+        int category_id FK
+        int publication_year
+        int total_copies
+        int available_copies
+    }
+
+    BOOK_AUTHORS {
+        int book_id PK,FK
+        int author_id PK,FK
+        int author_order
+    }
+
+    MEMBERS {
+        int member_id PK
+        string membership_number UK
+        string full_name
+        string email UK
+        string membership_status
+        string joined_date
+    }
+
+    LOANS {
+        int loan_id PK
+        int book_id FK
+        int member_id FK
+        string loan_date
+        string due_date
+        string return_date
+        string status
+    }

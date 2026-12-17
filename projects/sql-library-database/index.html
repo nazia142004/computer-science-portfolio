@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SQL Library Database Management System | Project Documentation</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to database documentation</a>
+
+  <header class="site-header">
+    <nav class="container nav-container" aria-label="Project page navigation">
+      <a class="brand" href="../../index.html#projects">
+        <span class="brand-badge" aria-hidden="true">&larr;</span>
+        <span>Back to Portfolio Projects</span>
+      </a>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-pressed="false">
+        <span id="theme-label">Dark Mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Project 2 &bull; SQLite Relational Database</span>
+        <h1 class="section-title">SQL Library Database Management System</h1>
+        <p class="section-lead">
+          Third Normal Form (3NF) library management database with foreign-key enforcement, analytical queries, views, transaction demonstrations, and automated integrity tests.
+        </p>
+      </div>
+
+      <div class="two-col-grid">
+        <article class="card">
+          <h2>Schema &amp; SQL Artefacts</h2>
+          <ul class="clean-list">
+            <li><a href="schema.sql"><code>schema.sql</code></a> &mdash; Six normalised tables (<code>authors</code>, <code>categories</code>, <code>books</code>, <code>book_authors</code>, <code>members</code>, <code>loans</code>), constraints, and 6 indexes.</li>
+            <li><a href="views.sql"><code>views.sql</code></a> &mdash; Views <code>vw_book_availability</code>, <code>vw_overdue_loans</code>, and <code>vw_member_loan_summary</code>.</li>
+            <li><a href="sample_data.sql"><code>sample_data.sql</code></a> &mdash; Explicitly labelled synthetic demonstration books, authors, members, and loans.</li>
+            <li><a href="queries.sql"><code>queries.sql</code></a> &mdash; Six analytical queries demonstrating <code>INNER JOIN</code>, <code>LEFT JOIN</code>, <code>GROUP BY</code>, <code>HAVING</code>, CTEs, and subqueries.</li>
+            <li><a href="transactions.sql"><code>transactions.sql</code></a> &mdash; Atomic checkout, return, and <code>ROLLBACK</code> safety examples.</li>
+            <li><a href="erd.mmd"><code>erd.mmd</code></a> &mdash; Mermaid Entity-Relationship Diagram source.</li>
+            <li><a href="run_demo.py"><code>run_demo.py</code></a> &amp; <a href="database_tests.py"><code>database_tests.py</code></a> &mdash; Query runner and integrity tests.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Local Execution (Windows PowerShell)</h2>
+          <p>Execute the SQL schema, sample data, queries, transactions, and integrity tests locally using Python's built-in SQLite engine:</p>
+          <pre style="overflow-x:auto;padding:12px;border-radius:8px;background:var(--bg-subtle);"><code>cd projects/sql-library-database
+python run_demo.py
+python -m unittest database_tests.py -v</code></pre>
+          <p><strong>Synthetic Data Notice:</strong> All records (<code>978-0-000-*</code> ISBNs, fictional authors, and <code>Demo Student</code> accounts) are synthetic demonstration data.</p>
+        </article>
+      </div>
+
+      <article class="card" style="margin-top:24px;">
+        <h2>Verified Integrity &amp; Query Outcomes</h2>
+        <ul class="clean-list">
+          <li><strong>Automated Integrity Suite:</strong> 6 of 6 tests passed verifying table/view creation, <code>PRAGMA foreign_keys = 1</code> enforcement, <code>UNIQUE</code>/<code>CHECK</code> rejections, many-to-many joins, overdue views, and transaction rollback.</li>
+          <li><strong>Query Output Evidence:</strong> See <a href="../../evidence/database-outputs/sql-library-demo.txt"><code>evidence/database-outputs/sql-library-demo.txt</code></a> and <a href="../../evidence/test-outputs/sql-library-tests.txt"><code>evidence/test-outputs/sql-library-tests.txt</code></a>.</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

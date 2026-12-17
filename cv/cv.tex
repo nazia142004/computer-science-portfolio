@@ -1,0 +1,113 @@
+% =============================================================================
+% Curriculum Vitae - Computer Science Working Student Portfolio
+% Designed for single-page ATS-friendly compilation with pdflatex or xelatex.
+%
+% NOTE:
+% All primary public profile details are populated for compilation.
+% Do NOT include private identifiers such as Student ID on a public CV.
+% =============================================================================
+
+\documentclass[10.5pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1.6cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\definecolor{navyaccent}{RGB}{12, 31, 61}
+\definecolor{slateaccent}{RGB}{66, 84, 109}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+% Section heading formatting
+\titleformat{\section}
+  {\large\bfseries\color{navyaccent}}
+  {}
+  {0em}
+  {}
+  [\vspace{-4pt}\rule{\linewidth}{0.6pt}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt, parsep=0pt}
+
+\begin{document}
+
+% --- HEADER ---
+\begin{center}
+  {\LARGE\bfseries\color{navyaccent} Nazia} \\[4pt]
+  {\small\color{slateaccent}
+    Berlin, Germany \quad|\quad
+    \href{mailto:navjotnazia@gmail.com}{navjotnazia@gmail.com} \quad|\quad
+    \href{https://github.com/nazia142004}{github.com/nazia142004} \quad|\quad
+    \href{https://de.linkedin.com/in/navjot-nazia-847ab0456}{LinkedIn}
+  }
+\end{center}
+
+% --- PROFILE ---
+\section*{Professional Profile}
+Motivated computer science student at Gisma University of Applied Sciences seeking a working student position in Data and AI. Demonstrates practical foundations in Python, relational database design with SQLite, and responsive frontend development with HTML5, CSS3, and Vanilla JavaScript, supported by automated unit testing and structured technical documentation.
+
+% --- EDUCATION ---
+\section*{Education}
+\textbf{Gisma University of Applied Sciences} \hfill \textit{Berlin, Germany} \\
+Bachelor's of Computer Science \hfill 2024--2028
+\begin{itemize}
+  \item Relevant Focus Areas: Software Development, Relational Databases, Web Technologies, Testing \& Documentation.
+  \item Individual Project: Built and tested a static portfolio website, Python CLI inventory application, SQLite library database, and client-side task dashboard.
+\end{itemize}
+
+% --- TECHNICAL SKILLS ---
+\section*{Technical Skills}
+\begin{itemize}
+  \item \textbf{Programming:} Python 3, JavaScript (ES6+), SQL
+  \item \textbf{Web Development:} HTML5, CSS3, Responsive Web Design, Accessible UI (WCAG 2.2 principles)
+  \item \textbf{Databases:} SQLite, Relational Database Design (3NF), Parameterised Queries, Constraints \& Transactions
+  \item \textbf{Development Tools:} Git, GitHub, GitHub Pages, Browser Developer Tools, LaTeX
+  \item \textbf{Software Engineering:} Automated Unit Testing (\texttt{unittest}), Debugging, Modular Programming, Technical Documentation
+\end{itemize}
+
+% --- ACADEMIC & TECHNICAL PROJECTS ---
+\section*{Academic \& Technical Projects}
+
+\textbf{Python Inventory Management System} \hfill \textit{Python 3, SQLite, unittest, CSV}
+\begin{itemize}
+  \item Implemented a modular CLI inventory manager with persistent SQLite storage, input validation, duplicate SKU rejection, low-stock alerts, total valuation calculation, and CSV export.
+  \item Verified functionality using 9 isolated \texttt{unittest} cases executed against temporary SQLite databases.
+\end{itemize}
+
+\textbf{SQL Library Database Management System} \hfill \textit{SQLite, SQL, Relational Design}
+\begin{itemize}
+  \item Designed a 3NF six-table schema (\texttt{authors}, \texttt{categories}, \texttt{books}, \texttt{book\_authors}, \texttt{members}, \texttt{loans}) with foreign-key enforcement, \texttt{CHECK}/\texttt{UNIQUE} constraints, and indexes.
+  \item Authored analytical queries using \texttt{INNER JOIN}, \texttt{LEFT JOIN}, \texttt{GROUP BY}, \texttt{HAVING}, CTEs, subqueries, views, and atomic checkout/return transactions, verified by automated integrity tests.
+\end{itemize}
+
+\textbf{Interactive Student Task Management Application} \hfill \textit{HTML5, CSS3, Vanilla JavaScript}
+\begin{itemize}
+  \item Built a responsive client-side task dashboard supporting task creation, editing, deletion, completion tracking, search, filtering, sorting, overdue detection, and \texttt{localStorage} persistence.
+  \item Applied safe DOM manipulation (\texttt{textContent} rather than \texttt{innerHTML}) and accessible ARIA feedback for GitHub Pages compatibility.
+\end{itemize}
+
+\textbf{Personal Computer Science Portfolio Website} \hfill \textit{HTML5, CSS3, JavaScript, GitHub Pages}
+\begin{itemize}
+  \item Designed and documented a responsive, accessible static portfolio featuring light/dark themes, interactive project filtering, and reproducible technical evidence.
+\end{itemize}
+
+% --- OPTIONAL SECTIONS (UNCOMMENT ONLY IF CONFIRMED BY STUDENT) ---
+% \section*{Relevant Experience}
+% \textbf{[Confirmed Role Title]} -- [Employer Name] \hfill [Dates]
+% \begin{itemize}
+%   \item [Confirmed responsibility or verified contribution]
+% \end{itemize}
+%
+% \section*{Languages \& Certifications}
+% \begin{itemize}
+%   \item \textbf{Languages:} [Confirmed Languages and Proficiency Levels]
+%   \item \textbf{Certifications:} [Confirmed Certifications Only]
+% \end{itemize}
+
+\end{document}
