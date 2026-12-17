@@ -21,14 +21,14 @@ Each component was evaluated using isolated automated verification alongside rea
 
 Measured directly in headless Google Chrome (1440&times;900 viewport, local HTTP server):
 
-- **DOMContentLoaded:** `1144 ms`
-- **Load Event End:** `1144 ms`
+- **DOMContentLoaded:** `783 ms`
+- **Load Event End:** `783 ms`
 - **Total Resource Transfer Size:** `34,372 bytes` (`~33.6 KB`) across 5 requests:
-  - `style.css`: `15,163 bytes` (`37 ms`)
-  - `main.js`: `13,238 bytes` (`142 ms`)
-  - `hero-illustration.svg`: `3,900 bytes` (`85 ms`)
-  - `profile.js`: `1,290 bytes` (`65 ms`)
-  - `favicon.svg`: `781 bytes` (`21 ms`)
+  - `style.css`: `15,163 bytes` (`31 ms`)
+  - `main.js`: `13,238 bytes` (`32 ms`)
+  - `hero-illustration.svg`: `3,900 bytes` (`32 ms`)
+  - `profile.js`: `1,290 bytes` (`32 ms`)
+  - `favicon.svg`: `781 bytes` (`4 ms`)
 - **Structural Checks:** `h1Count = 1`, `imageCount = 1`, `imagesMissingAlt = 0`, `skipLinkCount = 1`, `consoleErrorCount = 0`.
 
 ### Evaluation Limitations

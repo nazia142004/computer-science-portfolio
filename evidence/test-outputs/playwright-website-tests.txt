@@ -7,6 +7,6 @@ test_06_keyboard_accessibility_skip_link_and_performance_metrics (test_portfolio
 test_07_student_task_manager_full_workflow_and_persistence (test_portfolio_playwright.TestPortfolioAndTaskManager.test_07_student_task_manager_full_workflow_and_persistence) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 21.261s
+Ran 7 tests in 16.026s
 
 OK

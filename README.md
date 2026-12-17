@@ -115,8 +115,8 @@ pdflatex -interaction=nonstopmode cv.tex
 
 - **Python Inventory (`test_inventory.py`):** 9/9 tests passed (`0.386s`) — `evidence/test-outputs/python-inventory-tests.txt`
 - **SQL Library (`database_tests.py`):** 6/6 tests passed (`0.577s`) — `evidence/test-outputs/sql-library-tests.txt`
-- **Playwright Browser Suite (`test_portfolio_playwright.py`):** 7/7 tests passed (`21.261s`), 0 console errors, 0 broken links, 0 horizontal overflow across `375x812`, `768x1024`, `1024x768`, and `1440x900` — `evidence/test-outputs/playwright-website-tests.txt`
-- **Chrome Performance Audit:** `domContentLoadedMs = 1144 ms`, `loadEventMs = 1144 ms`, `totalResourceTransferBytes = 34,372 bytes` — `evidence/test-outputs/browser-performance-audit.json`
+- **Playwright Browser Suite (`test_portfolio_playwright.py`):** 7/7 tests passed (`16.026s`), 0 console errors, 0 broken links, 0 horizontal overflow across `375x812`, `768x1024`, `1024x768`, and `1440x900` — `evidence/test-outputs/playwright-website-tests.txt`
+- **Chrome Performance Audit:** `domContentLoadedMs = 783 ms`, `loadEventMs = 783 ms`, `totalResourceTransferBytes = 34,372 bytes` — `evidence/test-outputs/browser-performance-audit.json`
 
 ## Known Limitations & Personalisation Requirements
 

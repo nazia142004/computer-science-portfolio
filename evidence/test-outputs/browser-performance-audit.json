@@ -1,38 +1,38 @@
 {
-  "url": "http://127.0.0.1:65420/",
-  "domContentLoadedMs": 1144,
-  "loadEventMs": 1144,
+  "url": "http://127.0.0.1:53074/",
+  "domContentLoadedMs": 783,
+  "loadEventMs": 783,
   "totalResourceTransferBytes": 34372,
   "resources": [
     {
       "name": "style.css",
       "type": "link",
       "transferSize": 15163,
-      "durationMs": 37
+      "durationMs": 31
     },
     {
       "name": "hero-illustration.svg",
       "type": "img",
       "transferSize": 3900,
-      "durationMs": 85
+      "durationMs": 32
     },
     {
       "name": "profile.js",
       "type": "script",
       "transferSize": 1290,
-      "durationMs": 65
+      "durationMs": 32
     },
     {
       "name": "main.js",
       "type": "script",
       "transferSize": 13238,
-      "durationMs": 142
+      "durationMs": 32
     },
     {
       "name": "favicon.svg",
       "type": "other",
       "transferSize": 781,
-      "durationMs": 21
+      "durationMs": 4
     }
   ],
   "h1Count": 1,

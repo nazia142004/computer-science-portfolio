@@ -36,7 +36,7 @@ Outcome: **6 passed, 0 failed (`Ran 6 tests in 0.577s - OK`)** — Output log: `
 ## 3. Portfolio Website & Student Task Manager (`tests/website/test_portfolio_playwright.py`)
 
 Command: `python -m unittest test_portfolio_playwright.py -v` (Headless Google Chrome via Playwright)  
-Outcome: **7 passed, 0 failed (`Ran 7 tests in 21.261s - OK`)** — Output log: `evidence/test-outputs/playwright-website-tests.txt`
+Outcome: **7 passed, 0 failed (`Ran 7 tests in 16.026s - OK`)** — Output log: `evidence/test-outputs/playwright-website-tests.txt`
 
 | Test ID | Component | Test Objective | Expected Result | Actual Result | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ Outcome: **7 passed, 0 failed (`Ran 7 tests in 21.261s - OK`)** — Output log: 
 | WEB-03 | Theme toggle | Switch light -> dark, reload page, verify persistence | `data-theme="dark"` persists across `page.reload()` | Persisted `dark`, toggled back to `light` | Pass |
 | WEB-04 | Filtering & CV UI | Filter 3 projects (`3 -> 2 -> 2 -> 1 -> 3`), toggle CV preview, verify `cv/cv.pdf` download | Accurate card counts & downloadable `cv.pdf` | All filter counts & `cv.pdf` download verified | Pass |
 | WEB-05 | Responsive & mobile menu | Test `375x812`, `768x1024`, `1024x768`, `1440x900` + Escape drawer close | Zero horizontal overflow (`scrollWidth <= innerWidth`) | 0 overflow at all 4 viewports; drawer & Escape passed | Pass |
-| WEB-06 | Keyboard & timing | Verify `Tab` hits `.skip-link` first and load time `< 3000ms` | `.skip-link` focused; fast DOM/load timing | `.skip-link` focused; load completed in `1144 ms` | Pass |
+| WEB-06 | Keyboard & timing | Verify `Tab` hits `.skip-link` first and load time `< 3000ms` | `.skip-link` focused; fast DOM/load timing | `.skip-link` focused; load completed in `783 ms` | Pass |
 | JS-01 | Task Manager (`app.js`) | Validate empty title, create/edit/complete/delete tasks, XSS safety, overdue badge, search/filter, reload persistence, mobile `375x812` | All CRUD, XSS escape, `localStorage` persistence, 0 console errors | Full workflow & persistence passed with 0 console errors | Pass |
 
 ## 4. Tests Not Executed in Automated Environment
